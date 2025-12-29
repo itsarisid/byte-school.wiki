@@ -1,15 +1,22 @@
+# 🔗 Integration Module
 
-**Google Meet:**
-Conduct virtual classes and host meetings with students. Conduct online classes with screen sharing, white-boarding, and breakout rooms, which can be used for group work and collaboration.
+## Overview
 
-**Microsoft Teams:**
-Allows you to stay connected and organized with Chat, Meet, Call & Collaborate. Whether teachers are teaching remotely, in a live classroom, or doing a combination of the two, Teams simplify the ways of learning.
+The Integration Module is responsible for connecting Byte School with popular third-party services and platforms. This allows for a seamless extension of Byte School's capabilities, enabling institutions to leverage their existing tools for communication, virtual classrooms, and social media outreach.
 
-**Zoom:**
-Zoom, The integrated whiteboard and annotation features of the screen sharing capabilities make it simple for educators to design and conduct digital classes.
+## ✨ Key Features
 
-**Whatsapp Integration:**
-Educators can communicate with students and parents in a convenient and real-time manner. This can include sharing class materials, announcements, reminders, and answering questions.
+### 📹 Virtual Classroom Integration
+- **Google Meet**: Host secure live classes for up to 100 participants. Features include closed captions, attendance tracking, breakout rooms for group work, and Q&A/polling tools.
+- **Microsoft Teams**: Stay connected and organized with integrated chat, meetings, file sharing, and collaborative learning spaces.
+- **Zoom**: Conduct HD audio/video classes with up to 100 participants. Use features like screen sharing, digital whiteboards, annotations, and schedule password-protected, recordable sessions.
 
-**Social Media Marketing Tool:**
-Social media marketing in education connects globally, amplifying your institution's marketing goals daily.
+### 💬 Communication & Social Media
+- **WhatsApp Integration**: Communicate with students and parents in real-time. Share class materials, announcements, reminders, and automate the delivery of exam results.
+- **Social Media Marketing**: A central dashboard to plan, draft, schedule, and publish content to all your social networks. Includes tools for content curation, feed customization, and post moderation.
+
+## 🔗 Related Modules
+
+- **[LMS Module](./LMS-Module.md)**: Leverages virtual classroom integrations for delivering live online classes.
+- **[Communication Module](./Communication-Module.md)**: Works with WhatsApp and social media integrations to broaden communication channels.
+- **[Technical Module](./Technical-Module.md)**: Manages the setup and configuration of these third-party integrations.

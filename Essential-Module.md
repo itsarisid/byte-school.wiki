@@ -1,27 +1,28 @@
-**Application:**
-Streamline your admission process with this all-in-one solution. Collect, process, and complete applications in an easier and more efficient manner.
+# ✨ Essential Module
 
-**Assignment:**
-Assign and manage assignments to individual students, groups of students, or entire batches, with just a few clicks.
+## Overview
 
-**Attendance:**
-You can eliminate manual and erroneous inputs, and easily track attendance for multiple courses and classes.
+The Essential Module bundles the key features required for the smooth day-to-day operation of a school. It focuses on the fundamental interactions between teachers and students, including attendance, assignments, and scheduling, providing simple and efficient tools for managing the academic workflow.
 
-**Class Room:**
-IIWI provides the equipment and facilities you need to manage classrooms with the utmost professionalism. Streamline your classroom sessions and put your best foot forward today with IIWI.
+## ✨ Key Features
 
-**Gradebook:**
-With the Gradebook, you can manage your student's grades and track their online progress all from a centralized location.
+### ✅ Attendance & Scheduling
+- **Real-Time Attendance Tracking**: Capture attendance instantly with options for Biometric and RFID integration, and automatically send absence alerts to parents.
+- **Timetable Management**: Effortlessly create, manage, and share schedules with custom class timings, simple subject allocation, and instant swap notifications.
+- **Leave Request Management**: A streamlined process for students and staff to submit, track, and approve various types of leave (e.g., Sick, Holiday).
+- **Timesheet Tracking**: A simple tool for faculty and staff to record time, track productivity, and generate reports on work hours.
 
-**Leave Request:**
-It help to enhance the overall user system by providing options to send leave requests to different groups or sections of people.
+### 📝 Academics & Grading
+- **Assignment Management**: A flexible system for teachers to create assignments, and for students to submit them online. Includes real-time progress tracking and notifications.
+- **Comprehensive Gradebook**: A powerful grading tool with support for various grading scales (Traditional, Pass/Fail, etc.), real-time updates to parent/student portals, and detailed report generation.
+- **Classroom Management Hub**: A central platform for teachers to manage lesson plans, track student behavior, and communicate with students and parents.
 
-**Payment:**
-Efficient and integrated financial management suite helps you manage payments for student fees and course enrolment quickly and easily.
+### 🎟️ Applications & Payments
+- **Online Application Processing**: A transparent and customizable system to collect and process admission applications, with options for paid or free application forms.
+- **Online Payment Collection**: A secure and efficient suite to manage payments for fees and enrollment, supporting over 50 payment gateways with automated reconciliation.
 
-**Time Table:**
-Easily schedule sessions, manage multiple courses and batches, and notify students and faculty members with just a few clicks.
+## 🔗 Related Modules
 
-
-**Timesheet:**
-A powerful timesheet tool to track time. You can use it to record time, attendance, productivity, and other stats.
+- **[Core Module](./Core-Module.md)**: This module is tightly integrated with the Core Module, which manages the underlying student and course data.
+- **[LMS Module](./LMS-Module.md)**: Extends the basic assignment and gradebook features with more advanced e-learning capabilities.
+- **[Communication Module](./Communication-Module.md)**: Facilitates notifications related to attendance, timetables, and assignments.

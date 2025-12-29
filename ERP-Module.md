@@ -1,38 +1,35 @@
-**Accounting:**
-Manage ﬁnancial activities like invoicing, receipt, payments, and over dues, and balances all using one single integrated system.
+# 🗄️ ERP Module
 
-**Appraisals:**
-Streamline the evaluation process, gain insightful information, and implement periodical employee evaluations to continuously improve their workforce.
+## Overview
 
-**Assets Request:**
-Effectively track and manage the physical assets of the institution. Improve operational efficiency, reduce costs, and ensure that valuable assets are properly tracked, maintained, and utilized to support the educational mission of the institution.
+The Enterprise Resource Planning (ERP) Module acts as the central nervous system of Byte School, integrating all administrative and resource management processes into a single, unified system. It covers everything from finance and HR to procurement and sales, providing a comprehensive solution for managing the institution's business operations.
 
-**CRM:**
-Automate lead and opportunity tracking with a state-of-the-art CRM system built-in giving an unparallel competitive advantage.
+## ✨ Key Features
 
-**E-Commerce:**
-User-friendly and engaging shopping experience for students and parents. Institutions can offer personalized shopping experiences, with features such as recommendations, wish lists, and promotions.
+### 💰 Finance & Accounting
+- **Full Accounting Suite**: Manage bills, expenses, and bank synchronization. Generate detailed compliance reports like Balance Sheets, Profit & Loss, and General Ledgers.
+- **Expense Management**: Track and approve day-to-day expenses with easy reimbursement and department-wise reporting.
+- **Purchase Management**: A centralized procurement system with purchase authorizations, tenders, automated workflows, and in-depth statistics.
 
-**E-mail Integration:**
-Integrated emailing for tracking of emails sent, the ability to schedule emails, and the ability to see a history of all the emails sent in the application.
+### 👥 Human Resources (HR)
+- **Recruitment Portal**: Manage the entire hiring process, from tracking job offers to simplifying application management.
+- **Employee Appraisals**: Conduct 360-degree feedback and manage employee evaluations with an automated, periodical process.
+- **Payroll Processing**: Handle payroll for all employee types with structured contracts, allowances, deductions, and an employee self-service portal.
 
-**E-mail Marketing:**
-Send mass emails to students, parents, or future prospective students and keep them informed about your new offerings.
+### 📈 Sales & Marketing
+- **Customer Relationship Management (CRM)**: A true customer-centric CRM to automate lead tracking, log calls and meetings, and plan activities.
+- **Sales Funnel Management**: Streamline the sales process from clear quoting and product pricing to contract generation.
+- **Email Marketing**: Build and run mass email campaigns with audience segmentation and tracking for open rates and link clicks.
 
-**Expense:**
-Educational institutions manage their expenses more efficiently, reduce the risk of errors, optimize budget utilization, and improve financial reporting and decision-making.
+### 📦 Asset & Inventory Management
+- **Stock Management**: A barcode-enabled inventory system with multi-location support, double-entry stock management, and full traceability.
+- **Asset Request Tracking**: Track requests for and usability of physical assets like school equipment and laptops.
 
-**Payroll:**
-Easily manages payroll for all types of employees of an organization with batch payslip creation integrated with daily attendance.
+### 🛒 E-Commerce Platform
+- **Integrated Online Store**: Collect fees or sell products with a built-in e-commerce platform, featuring modern themes and support for 50+ payment gateways.
 
-**Purchase:**
-Create Indents and manage all organization-wide purchases from a centralized procurement management system with ease.
+## 🔗 Related Modules
 
-**Recruitment:**
-Recruit organizational staff with a built-in recruitment portal providing all the insights into workforce needs.
-
-**Sales:**
-Streamline the sales process, reduce manual errors, and increase productivity within your organization.
-
-**Stock:**
-Ensure that your organization always has accurate and up-to-date inventory levels, reducing the risk of stockouts and overstocking.
+- **[Core Module](./Core-Module.md)**: Provides the foundational data that the ERP module uses for its processes.
+- **[Management Module](./Management-Module.md)**: Works closely with the ERP module for high-level strategic planning and oversight.
+- **[Technical Module](./Technical-Module.md)**: Handles the technical configuration and integration of the various ERP components.
