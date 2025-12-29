@@ -35,3 +35,4 @@ Recruit organizational staff with a built-in recruitment portal providing all th
 Streamline the sales process, reduce manual errors, and increase productivity within your organization.
 
 **Stock:**
+Ensure that your organization always has accurate and up-to-date inventory levels, reducing the risk of stockouts and overstocking.
